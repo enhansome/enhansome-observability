@@ -83,10 +83,10 @@ Get any data – metrics, events, logs, traces – from everywhere – systems, 
 
 ### Metrics
 
-* [cAdvisor](https://github.com/google/cadvisor) ⭐ 19,564 | 🐛 79 | 🌐 Go | 📅 2026-11-20 - Container Advisor that provides container users an understanding of the resource usage and performance characteristics of their running containers.
-* [ctop](https://github.com/bcicen/ctop) ⭐ 17,860 | 🐛 122 | 🌐 Go | 📅 2024-07-08 - Top-like interface for container metrics.
-* [Node-exporter](https://github.com/prometheus/node_exporter) ⭐ 13,994 | 🐛 346 | 🌐 Go | 📅 2026-12-01 - Prometheus stack, Exporter for machine metrics.
-* [Kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) ⭐ 2,280 | 🐛 5 | 🌐 Go | 📅 2026-11-26 - Kubernetes operator for synthetic monitoring and continuous process verification.
+* [cAdvisor](https://github.com/google/cadvisor) ⭐ 19,563 | 🐛 81 | 🌐 Go | 📅 2026-11-20 - Container Advisor that provides container users an understanding of the resource usage and performance characteristics of their running containers.
+* [ctop](https://github.com/bcicen/ctop) ⭐ 17,861 | 🐛 122 | 🌐 Go | 📅 2024-07-08 - Top-like interface for container metrics.
+* [Node-exporter](https://github.com/prometheus/node_exporter) ⭐ 14,003 | 🐛 348 | 🌐 Go | 📅 2026-12-01 - Prometheus stack, Exporter for machine metrics.
+* [Kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) ⭐ 2,279 | 🐛 14 | 🌐 Go | 📅 2026-11-26 - Kubernetes operator for synthetic monitoring and continuous process verification.
 * [sls-dev-tools](https://github.com/Theodo-UK/sls-dev-tools) ⭐ 871 | 🐛 62 | 🌐 JavaScript | 📅 2023-04-25 - The Developer Tools for the Serverless World - think Chrome Dev Tools but for Serverless.
 * [ingraind](https://github.com/foniod/foniod) ⚠️ Archived - Security monitoring agent built around RedBPF for complex containerized environments and endpoints.
 * [SSL Certificate Monitor](https://github.com/brancogao/ssl-certificate-monitor) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-18 - Open-source SSL/TLS certificate expiry monitoring tool with email alerts for observability of certificate health.
@@ -103,16 +103,16 @@ Get any data – metrics, events, logs, traces – from everywhere – systems, 
 
 <!--lint ignore double-link-->
 
-* [Elastic Beats](https://github.com/elastic/beats) ⭐ 12,658 | 🐛 1,148 | 🌐 Go | 📅 2026-12-01 - Lightweight shippers for Elasticsearch & Logstash, Elastic stack.
+* [Elastic Beats](https://github.com/elastic/beats) ⭐ 12,657 | 🐛 1,138 | 🌐 Go | 📅 2026-12-02 - Lightweight shippers for Elasticsearch & Logstash, Elastic stack.
 * [Tcollector](https://github.com/OpenTSDB/tcollector) ⭐ 508 | 🐛 25 | 🌐 Python | 📅 2024-06-10 - Data collection framework for OpenTSDB.
 * [Collectd](http://collectd.org/) - The system statistics collection daemon.
 * [Performance Co-Pilot](https://pcp.io/) - System performance analysis toolkit.
 
 <!--lint ignore double-link-->
 
-* [Kube State Metrics](https://github.com/kubernetes/kube-state-metrics) ⭐ 6,246 | 🐛 106 | 🌐 Go | 📅 2026-11-30 - The kube-state-metrics is a simple service that listens to the Kubernetes API server and generates metrics about the state of the objects.
+* [Kube State Metrics](https://github.com/kubernetes/kube-state-metrics) ⭐ 6,248 | 🐛 106 | 🌐 Go | 📅 2026-12-02 - The kube-state-metrics is a simple service that listens to the Kubernetes API server and generates metrics about the state of the objects.
 
-* [netwatch](https://github.com/matthart1983/netwatch) ⭐ 3,905 | 🐛 6 | 🌐 Rust | 📅 2026-11-28 - Network diagnostics TUI for operators: real-time per-process connection attribution via an eBPF kprobe (with `lsof`/`ss` fallback), libpcap-based deep packet inspection across 13 protocols (TLS, QUIC, HTTP, DNS, SSH, MQTT, SNMP, ...), full RFC 9001 QUIC Initial decryption with cross-packet ClientHello reassembly, JA4 fingerprinting, TCP retransmit and out-of-order analytics, and an optional Landlock sandbox. Rust, MIT, macOS and Linux.
+* [netwatch](https://github.com/matthart1983/netwatch) ⭐ 3,915 | 🐛 4 | 🌐 Rust | 📅 2026-12-02 - Network diagnostics TUI for operators: real-time per-process connection attribution via an eBPF kprobe (with `lsof`/`ss` fallback), libpcap-based deep packet inspection across 13 protocols (TLS, QUIC, HTTP, DNS, SSH, MQTT, SNMP, ...), full RFC 9001 QUIC Initial decryption with cross-packet ClientHello reassembly, JA4 fingerprinting, TCP retransmit and out-of-order analytics, and an optional Landlock sandbox. Rust, MIT, macOS and Linux.
 
 * [Express State Metrics](https://github.com/RafalWilinski/express-status-monitor) ⭐ 3,609 | 🐛 68 | 🌐 JavaScript | 📅 2026-02-16 - Simple, self-hosted module based on Socket.io and Chart.js to report realtime server metrics for Express-based node servers.
 
@@ -122,17 +122,17 @@ Get any data – metrics, events, logs, traces – from everywhere – systems, 
 
 * [SkyAPM-dotnet](https://github.com/SkyAPM/SkyAPM-dotnet) ⭐ 1,655 | 🐛 3 | 🌐 C# | 📅 2026-11-22 - Native support agent in C# and .NETStandard platform, with the helps from Apache SkyWalking committer team.
 
-* [Kepler](https://github.com/sustainable-computing-io/kepler) ⭐ 1,609 | 🐛 82 | 🌐 Go | 📅 2026-12-01 - Prometheus exporter that reads hardware power sensors and attributes energy use to Kubernetes nodes, containers, pods, and VMs.
+* [Kepler](https://github.com/sustainable-computing-io/kepler) ⭐ 1,609 | 🐛 76 | 🌐 Go | 📅 2026-12-02 - Prometheus exporter that reads hardware power sensors and attributes energy use to Kubernetes nodes, containers, pods, and VMs.
 
-* [pktvisor](https://github.com/ns1labs/pktvisor) ⭐ 528 | 🐛 1 | 🌐 C++ | 📅 2026-11-24 - Observability agent for summarizing high volume, information dense data streams down to lightweight, immediately actionable observability data directly at the edge.
+* [pktvisor](https://github.com/ns1labs/pktvisor) ⭐ 528 | 🐛 3 | 🌐 C++ | 📅 2026-12-02 - Observability agent for summarizing high volume, information dense data streams down to lightweight, immediately actionable observability data directly at the edge.
 
 * [inspectIT Ocelot](https://github.com/inspectIT/inspectit-ocelot) ⭐ 221 | 🐛 80 | 🌐 Java | 📅 2026-02-11 - Java agent for collecting performance, tracing and business data.
 
-* [ros2\_pulse](https://github.com/TanayK07/ros2_pulse) ⭐ 59 | 🐛 2 | 🌐 C++ | 📅 2026-12-01 - LD\_PRELOAD library that counts per-topic publish and callback rates inside ROS 2 processes, with a Prometheus and OTLP exporter, alert rules and a Grafana dashboard.
+* [ros2\_pulse](https://github.com/TanayK07/ros2_pulse) ⭐ 59 | 🐛 1 | 🌐 C++ | 📅 2026-12-02 - LD\_PRELOAD library that counts per-topic publish and callback rates inside ROS 2 processes, with a Prometheus and OTLP exporter, alert rules and a Grafana dashboard.
 
 * [duplicacy-exporter](https://github.com/GeiserX/duplicacy-exporter) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Real-time Prometheus exporter for Duplicacy backups with live speed, progress, and completion metrics.
 
-* [Kilobat CLI](https://github.com/seifip/kilobat-cli) ⭐ 7 | 🐛 0 | 🌐 Swift | 📅 2026-11-28 - GPL-3.0-only macOS command-line network monitoring and diagnostics with JSON output and a local MCP server.
+* [Kilobat CLI](https://github.com/seifip/kilobat-cli) ⭐ 7 | 🐛 0 | 🌐 Swift | 📅 2026-12-02 - GPL-3.0-only macOS command-line network monitoring and diagnostics with JSON output and a local MCP server.
 
 * [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) ⭐ 3 | 🐛 0 | 🌐 Rust | 📅 2026-11-26 - Desktop app and CLI that watch the network path to several hosts at once: per-hop packet loss and latency over time, local SQLite history and a report for the ISP. Rust, MIT or Apache-2.0.
 
@@ -150,15 +150,15 @@ Get any data – metrics, events, logs, traces – from everywhere – systems, 
 
 <!--lint ignore double-link-->
 
-* [OpenTelemetry eBPF Instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) ⭐ 646 | 🐛 327 | 🌐 C | 📅 2026-12-01 - Zero-code instrumentation that uses eBPF to produce OpenTelemetry trace spans and RED metrics for HTTP/S and gRPC services, without changing the application; the upstream project of Grafana Beyla.
+* [OpenTelemetry eBPF Instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) ⭐ 648 | 🐛 327 | 🌐 C | 📅 2026-12-02 - Zero-code instrumentation that uses eBPF to produce OpenTelemetry trace spans and RED metrics for HTTP/S and gRPC services, without changing the application; the upstream project of Grafana Beyla.
 * [inspectIT Ocelot](https://github.com/inspectIT/inspectit-ocelot) ⭐ 221 | 🐛 80 | 🌐 Java | 📅 2026-02-11 - Java agent for collecting performance, tracing and business data.
 
 ### Logging
 
 <!--lint ignore double-link-->
 
-* [Elastic Beats](https://github.com/elastic/beats) ⭐ 12,658 | 🐛 1,148 | 🌐 Go | 📅 2026-12-01 - Lightweight shippers for Elasticsearch & Logstash, Elastic stack.
-* [Grafana Alloy](https://github.com/grafana/alloy) ⭐ 3,719 | 🐛 1,307 | 🌐 Go | 📅 2026-12-01 - Grafana's OpenTelemetry Collector distribution that unifies logs, metrics, and traces in a single agent; the supported successor to Promtail and Grafana Agent.
+* [Elastic Beats](https://github.com/elastic/beats) ⭐ 12,657 | 🐛 1,138 | 🌐 Go | 📅 2026-12-02 - Lightweight shippers for Elasticsearch & Logstash, Elastic stack.
+* [Grafana Alloy](https://github.com/grafana/alloy) ⭐ 3,724 | 🐛 1,320 | 🌐 Go | 📅 2026-12-02 - Grafana's OpenTelemetry Collector distribution that unifies logs, metrics, and traces in a single agent; the supported successor to Promtail and Grafana Agent.
 * [mTAIL](http://ophilipp.free.fr/op_tail.htm) - Windows program that extract internal monitoring data from application logs for collection in a timeseries database.
 
 ### Events & Problems
@@ -166,17 +166,17 @@ Get any data – metrics, events, logs, traces – from everywhere – systems, 
 * [kubernetes-event-exporter](https://github.com/opsgenie/kubernetes-event-exporter) ⚠️ Archived - This tool allows exporting the often missed Kubernetes events to various outputs so that they can be used for observability or alerting purposes.
 * [KubeEye](https://github.com/kubesphere/kubeeye) ⭐ 849 | 🐛 38 | 🌐 Go | 📅 2025-06-25 - Aims to find various problems on Kubernetes, such as application misconfiguration (using Polaris), cluster components unhealthy and node problems (using Node-Problem-Detector).
 * [kspan](https://github.com/weaveworks-experiments/kspan) ⭐ 806 | 🐛 20 | 🌐 Go | 📅 2023-06-24 - Turning Kubernetes Events into spans.
-* [CrashPilot](https://github.com/CrashPilotX/crashpilot-agent) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Open-source (MIT) Linux crash forensics agent that explains why a machine went down: OOM kills, kernel panics, NVIDIA Xid GPU faults, thermal shutdowns, PCIe and disk errors. `crashpilot classify` works offline on pasted logs, and a Kubernetes DaemonSet is included.
+* [CrashPilot](https://github.com/CrashPilotX/crashpilot-agent) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Open-source (MIT) Linux crash forensics agent that explains why a machine went down: OOM kills, kernel panics, NVIDIA Xid GPU faults, thermal shutdowns, PCIe and disk errors. `crashpilot classify` works offline on pasted logs, and a Kubernetes DaemonSet is included.
 * [kausa](https://github.com/fedeam/kausa) ⭐ 0 | 🐛 7 | 🌐 Rust | 📅 2026-12-01 - Kubernetes controller that groups the Warning events and failing Pods of a workload into one incident and writes an LLM-generated explanation as an Event on the workload. Read-only, redacts what it sends and works with local models. Pre-alpha.
 
 ## 4. Load Generators and Synthetic Traffic
 
-* [Locust](https://github.com/locustio/locust) ⭐ 28,322 | 🐛 23 | 🌐 Python | 📅 2026-11-27 - Easy-to-use, distributed, user load testing tool. It is intended for load-testing web sites (or other systems) and figuring out how many concurrent users a system can handle.
-* [Vegeta](https://github.com/tsenart/vegeta) ⭐ 25,263 | 🐛 126 | 🌐 Go | 📅 2026-11-18 - HTTP load testing tool built out of a need to drill HTTP services with a constant request rate. It can be used both as a command line utility and a library.
-* [GoReplay](https://github.com/buger/goreplay) ⭐ 19,334 | 🐛 341 | 🌐 Go | 📅 2026-01-27 - Open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data.
+* [Locust](https://github.com/locustio/locust) ⭐ 28,326 | 🐛 21 | 🌐 Python | 📅 2026-12-02 - Easy-to-use, distributed, user load testing tool. It is intended for load-testing web sites (or other systems) and figuring out how many concurrent users a system can handle.
+* [Vegeta](https://github.com/tsenart/vegeta) ⭐ 25,264 | 🐛 126 | 🌐 Go | 📅 2026-11-18 - HTTP load testing tool built out of a need to drill HTTP services with a constant request rate. It can be used both as a command line utility and a library.
+* [GoReplay](https://github.com/buger/goreplay) ⭐ 19,337 | 🐛 341 | 🌐 Go | 📅 2026-01-27 - Open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data.
 * [ghz](https://github.com/bojand/ghz) ⭐ 3,361 | 🐛 101 | 🌐 Go | 📅 2026-12-01 - Simple gRPC benchmarking and load testing tool inspired by hey and grpcurl.
 * [Yandex Tank](https://github.com/yandex/yandex-tank) ⭐ 2,597 | 🐛 98 | 🌐 Python | 📅 2026-10-27 - Yandex.Tank is an extensible open source load testing tool for advanced Linux users which is especially good as a part of an automated load testing suite.
-* [Taurus](https://github.com/Blazemeter/taurus) ⭐ 2,117 | 🐛 45 | 🌐 Python | 📅 2026-11-26 - Relies on JMeter, Gatling, Locust.io, Grinder and Selenium WebDriver as its underlying tools. Free and open source under Apache 2.0 License.
+* [Taurus](https://github.com/Blazemeter/taurus) ⭐ 2,118 | 🐛 45 | 🌐 Python | 📅 2026-11-26 - Relies on JMeter, Gatling, Locust.io, Grinder and Selenium WebDriver as its underlying tools. Free and open source under Apache 2.0 License.
 * [Bender](https://github.com/pinterest/bender) ⭐ 664 | 🐛 6 | 🌐 Go | 📅 2024-04-19 - Makes it easy to build load testing applications for services using protocols like HTTP, Thrift, Protocol Buffers and many more. Bender provides a library of flexible, powerful primitives that can be combined (with plain Go code) to build load testers customized to any use case and that evolve with your service over time.
 * [Pandora](https://github.com/yandex/pandora) ⭐ 458 | 🐛 30 | 🌐 Go | 📅 2026-10-04 - High-performance load generator in Go language. It has built-in HTTP(S) and HTTP/2 support and you can write your own load scenarios in Go, compiling them just before your test.
 * [phantom](https://github.com/yandex-load/phantom/tree/master/examples) ⭐ 72 | 🐛 4 | 🌐 C | 📅 2020-02-04 - Evgeniy Mamchits' phantom is a very fast (100 000+ RPS) shooter written in C++ (default).
@@ -193,10 +193,10 @@ Get any data – metrics, events, logs, traces – from everywhere – systems, 
 
 The transport tools simply serve as transport pipelines for data. This includes messaging systems, proprietary protocols and exchange formats.
 
-* [RocketMQ](https://github.com/apache/incubator-rocketmq) ⭐ 22,672 | 🐛 734 | 🌐 Java | 📅 2026-11-27 - A low latency, reliable, scalable, easy to use message oriented middleware born from alibaba massive messaging business.
-* [Aeron](https://github.com/real-logic/Aeron) ⭐ 8,986 | 🐛 19 | 🌐 Java | 📅 2026-12-01 - Efficient reliable UDP unicast, UDP multicast, and IPC message transport.
-* [Disque](https://github.com/antirez/disque) ⭐ 8,075 | 🐛 59 | 🌐 C | 📅 2021-03-17 - Distributed message broker.
-* [VerneMQ](https://github.com/vernemq/vernemq) ⭐ 3,664 | 🐛 186 | 🌐 Erlang | 📅 2026-12-01 - Open source software, extendable, and enterprise support is available.
+* [RocketMQ](https://github.com/apache/incubator-rocketmq) ⭐ 22,670 | 🐛 736 | 🌐 Java | 📅 2026-12-01 - A low latency, reliable, scalable, easy to use message oriented middleware born from alibaba massive messaging business.
+* [Aeron](https://github.com/real-logic/Aeron) ⭐ 8,989 | 🐛 20 | 🌐 Java | 📅 2026-12-02 - Efficient reliable UDP unicast, UDP multicast, and IPC message transport.
+* [Disque](https://github.com/antirez/disque) ⭐ 8,074 | 🐛 59 | 🌐 C | 📅 2021-03-17 - Distributed message broker.
+* [VerneMQ](https://github.com/vernemq/vernemq) ⭐ 3,664 | 🐛 188 | 🌐 Erlang | 📅 2026-12-02 - Open source software, extendable, and enterprise support is available.
 * [Mist](https://github.com/nanopack/mist) ⭐ 662 | 🐛 6 | 🌐 Go | 📅 2023-09-27 - A distributed, tag-based pub/sub service.
 * [Ascoltatori](https://github.com/mcollina/ascoltatori) ⚠️ Archived - Pub/sub library for Node.
 * [Malamute](https://github.com/zeromq/malamute) ⭐ 337 | 🐛 29 | 🌐 C | 📅 2025-06-25 - ZeroMQ enterprise messaging broker.
@@ -231,11 +231,11 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ### Metrics
 
-* [Telegraf](https://github.com/influxdata/telegraf) ⭐ 17,929 | 🐛 430 | 🌐 Go | 📅 2026-12-01 - TICK stack, The plugin-driven server agent for collecting & reporting metrics.
+* [Telegraf](https://github.com/influxdata/telegraf) ⭐ 17,932 | 🐛 431 | 🌐 Go | 📅 2026-12-02 - TICK stack, The plugin-driven server agent for collecting & reporting metrics.
 
 <!--lint ignore double-link-->
 
-* [statsd](https://github.com/statsd/statsd) ⭐ 18,075 | 🐛 94 | 🌐 JavaScript | 📅 2025-05-20 - A network daemon that runs on the Node.js platform and listens for statistics, like counters and timers, sent over UDP or TCP and sends aggregates to one or more pluggable backend services.
+* [statsd](https://github.com/statsd/statsd) ⭐ 18,078 | 🐛 94 | 🌐 JavaScript | 📅 2025-05-20 - A network daemon that runs on the Node.js platform and listens for statistics, like counters and timers, sent over UDP or TCP and sends aggregates to one or more pluggable backend services.
 * [Prometheus](https://prometheus.io/) - The Prometheus monitoring system and time series database.
 * [Grafana Mimir](https://grafana.com/oss/mimir/) - Mimir is an open source, horizontally scalable, highly available, multi-tenant TSDB for long-term storage for Prometheus.
 
@@ -243,11 +243,11 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 <!--lint ignore double-link-->
 
-* [Loki](https://github.com/grafana/loki) ⭐ 29,312 | 🐛 1,054 | 🌐 Go | 📅 2026-12-01 - Horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus.
-* [logdy](https://github.com/logdyhq/logdy-core) ⭐ 2,321 | 🐛 37 | 🌐 Go | 📅 2025-08-25 - Supercharge terminal logs with web browser UI and low-code. It's like jq, tail, less, grep and awk merged together and available in a clean UI. Self-hosted, single binary.
-* [Logbook](https://github.com/zalando/logbook) ⭐ 2,070 | 🐛 30 | 🌐 Java | 📅 2026-11-16 - Extensible Java library to enable complete request and response logging for different client- and server-side technologies.
+* [Loki](https://github.com/grafana/loki) ⭐ 29,324 | 🐛 1,056 | 🌐 Go | 📅 2026-12-02 - Horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus.
+* [logdy](https://github.com/logdyhq/logdy-core) ⭐ 2,322 | 🐛 37 | 🌐 Go | 📅 2025-08-25 - Supercharge terminal logs with web browser UI and low-code. It's like jq, tail, less, grep and awk merged together and available in a clean UI. Self-hosted, single binary.
+* [Logbook](https://github.com/zalando/logbook) ⭐ 2,069 | 🐛 30 | 🌐 Java | 📅 2026-11-16 - Extensible Java library to enable complete request and response logging for different client- and server-side technologies.
 * [Brubeck](https://github.com/github/brubeck) ⚠️ Archived - Statsd-compatible stats aggregator written in C.
-* [kibbr](https://github.com/pratyaydeep/kibbr) ⭐ 21 | 🐛 0 | 🌐 Rust | 📅 2026-11-17 - Log store for structured JSON logs that compresses them, often below zstd -19, and keeps them queryable from a CLI or web console. Single static Rust binary.
+* [kibbr](https://github.com/pratyaydeep/kibbr) ⭐ 22 | 🐛 0 | 🌐 Rust | 📅 2026-11-17 - Log store for structured JSON logs that compresses them, often below zstd -19, and keeps them queryable from a CLI or web console. Single static Rust binary.
 * [PFC-JSONL](https://github.com/ImpossibleForge/pfc-jsonl) ⭐ 7 | 🐛 0 | 📅 2026-06-19 - Specialized JSONL log compressor with block-level timestamp indexing for efficient log storage. \~9% compression ratio with Fluent Bit integration and DuckDB queryable archives.
 * [logden](https://github.com/ginkida/logden) ⭐ 5 | 🐛 8 | 🌐 Go | 📅 2026-10-29 - Compact centralized logging gateway that ingests logs over HTTP into a Go stdlib service and stores them in ClickHouse, built to run on a \~1 GB RAM VPS.
 * [Graylog](https://www.graylog.org/) - Simply great centralized log management.
@@ -271,10 +271,10 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 <!--lint ignore double-link-->
 
-* [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) ⭐ 6,853 | 🐛 396 | 🌐 Rust | 📅 2026-12-01 - Open-source, cloud-native observability database with unified SQL and PromQL support for metrics, logs, and traces.
+* [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) ⭐ 6,857 | 🐛 409 | 🌐 Rust | 📅 2026-12-02 - Open-source, cloud-native observability database with unified SQL and PromQL support for metrics, logs, and traces.
 * [Netflix Atlas](https://github.com/Netflix/atlas) ⭐ 3,589 | 🐛 13 | 🌐 Scala | 📅 2026-12-01 - Atlas features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly.
 * [Metric Tank](https://github.com/grafana/metrictank) ⚠️ Archived - Provides high availability and efficient long-term storage, retrieval, and processing for large-scale environments.
-* [LynxDB](https://github.com/lynxbase/lynxdb) ⭐ 301 | 🐛 156 | 🌐 Go | 📅 2026-12-01 - Lightweight columnar log analytics database with a pipe-style query language inspired by SPL.
+* [LynxDB](https://github.com/lynxbase/lynxdb) ⭐ 302 | 🐛 156 | 🌐 Go | 📅 2026-12-01 - Lightweight columnar log analytics database with a pipe-style query language inspired by SPL.
 * [Prometheus](https://prometheus.io/) - The Prometheus monitoring system and time series database.
 * [VictoriaMetrics](https://victoriametrics.com/) - Fast, cost-effective and scalable monitoring solution and time series database.
 * [InfluxDB](https://influxdata.com) - Open-source time series database developed by InfluxData.
@@ -291,11 +291,11 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ### "Meta Projects" (data storage, multi-tenant, aggregation, high availability, etc)
 
-* [Cortex](https://github.com/cortexproject/cortex) ⭐ 5,884 | 🐛 288 | 🌐 Go | 📅 2026-12-01 - Horizontally scalable, highly available, multi-tenant, long term storage for Prometheus.
+* [Cortex](https://github.com/cortexproject/cortex) ⭐ 5,884 | 🐛 288 | 🌐 Go | 📅 2026-12-02 - Horizontally scalable, highly available, multi-tenant, long term storage for Prometheus.
 * [M3](https://github.com/m3db/m3) ⭐ 4,909 | 🐛 176 | 🌐 Go | 📅 2026-11-14 - Distributed TSDB and Query Engine, Prometheus Sidecar, Metrics Aggregator, and more such as Graphite storage and query engine.
 * [Promscale](https://github.com/timescale/promscale) ⚠️ Archived - Unified metric and trace observability backend for Prometheus, Jaeger and OpenTelemetry built on PostgreSQL and TimescaleDB.
 * [Observatorium](https://github.com/observatorium/observatorium) ⭐ 226 | 🐛 24 | 🌐 Go | 📅 2025-04-16 - This system will allow you to ingest, store and use common observability signals like metrics, logging and tracing.
-* [PulsusDB](https://github.com/digitalis-io/pulsusdb) ⭐ 4 | 🐛 20 | 🌐 Rust | 📅 2026-11-26 - Open-source observability backend for metrics, logs and traces, using ClickHouse with OpenTelemetry ingestion and PromQL, LogQL and TraceQL query APIs.
+* [PulsusDB](https://github.com/digitalis-io/pulsusdb) ⭐ 4 | 🐛 23 | 🌐 Rust | 📅 2026-12-02 - Open-source observability backend for metrics, logs and traces, using ClickHouse with OpenTelemetry ingestion and PromQL, LogQL and TraceQL query APIs.
 * [qryn](https://qryn.metrico.in/) - Polyglot monitoring and observability.
 * [Thanos](https://thanos.io/) - Highly available Prometheus setup with long term storage capabilities.
 * [Opstrace](https://opstrace.com/) - The Opstrace Distribution is a secure, horizontally-scalable, open source observability platform that you can install in your cloud account.
@@ -306,7 +306,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 <!--lint ignore double-link-->
 
 * [Zipkin](https://github.com/openzipkin/zipkin) ⭐ 17,482 | 🐛 176 | 🌐 Java | 📅 2026-11-18 - A distributed tracing system.
-* [Grafana Tempo](https://github.com/grafana/tempo) ⭐ 5,604 | 🐛 156 | 🌐 Go | 📅 2026-12-01 - Open source, easy-to-use and high-scale distributed tracing backend.
+* [Grafana Tempo](https://github.com/grafana/tempo) ⭐ 5,608 | 🐛 161 | 🌐 Go | 📅 2026-12-02 - Open source, easy-to-use and high-scale distributed tracing backend.
 * [Jaeger](https://www.jaegertracing.io/) - Monitor and troubleshoot transactions in complex distributed systems.
 
 <!--lint ignore double-link-->
@@ -321,12 +321,12 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ### Graph Database
 
-* [Neo4j](https://github.com/neo4j/neo4j) ⭐ 17,518 | 🐛 263 | 🌐 Java | 📅 2026-11-23 - Graphs for Everyone.
+* [Neo4j](https://github.com/neo4j/neo4j) ⭐ 17,531 | 🐛 263 | 🌐 Java | 📅 2026-11-23 - Graphs for Everyone.
 * [ArangoDB](https://www.arangodb.com/) - Natively store data for graph, document and search needs.
 
 ### SQL Database
 
-* [PostgreSQL](https://github.com/postgres/postgres) ⭐ 23,022 | 🐛 0 | 🌐 C | 📅 2026-12-01 - Open source relational database.
+* [PostgreSQL](https://github.com/postgres/postgres) ⭐ 23,047 | 🐛 0 | 🌐 C | 📅 2026-12-02 - Open source relational database.
 * [MySQL](https://www.mysql.com/) - Relational database management system.
 * [MariaDB](https://mariadb.org/) - Open source relational database.
 * [CockroachDB](https://www.cockroachlabs.com/) - Delivers Distributed SQL, combining the familiarity of relational data with limitless, elastic cloud scale, bulletproof resilience, and more.
@@ -351,19 +351,19 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ### Dashboarding
 
-* [Kibana](https://github.com/elastic/kibana) ⭐ 21,401 | 🐛 14,629 | 🌐 TypeScript | 📅 2026-12-01 - Elastic stack.
-* [Chronograf](https://github.com/influxdata/chronograf) ⭐ 1,568 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-25 - User interface and administrative component of the InfluxDB platform.
+* [Kibana](https://github.com/elastic/kibana) ⭐ 21,405 | 🐛 14,632 | 🌐 TypeScript | 📅 2026-12-02 - Elastic stack.
+* [Chronograf](https://github.com/influxdata/chronograf) ⭐ 1,568 | 🐛 53 | 🌐 TypeScript | 📅 2026-12-02 - User interface and administrative component of the InfluxDB platform.
 * [Skooner](https://github.com/skooner-k8s/skooner) ⭐ 1,443 | 🐛 109 | 🌐 JavaScript | 📅 2024-06-30 - Simple Kubernetes real-time dashboard and management.
 * [SLO-Tracker](https://github.com/roshan8/slo-tracker) ⭐ 400 | 🐛 2 | 🌐 TypeScript | 📅 2023-01-30 - A simple but effective way to track SLO's and Error budgets. SLO-tracker can be integrated with few alerting tools via webhook integration to receive SLO voilating incidents.
-* [StatLite](https://github.com/PVRLabs/statlite) ⭐ 262 | 🐛 0 | 🌐 Go | 📅 2026-11-30 - Ultra-light self-hosted metrics dashboard for small Spring Boot deployments. Polls Spring Boot Actuator directly, stores samples in SQLite, and runs as a single Go binary.
-* [KubeStellar Console](https://github.com/kubestellar/console) ⭐ 155 | 🐛 88 | 🌐 TypeScript | 📅 2026-12-01 - AI-powered multi-cluster Kubernetes dashboard with real-time observability across edge and cloud clusters, CNCF project integrations (Prometheus, Grafana, Istio, Falco, OPA), and 160+ monitoring cards.
+* [StatLite](https://github.com/PVRLabs/statlite) ⭐ 277 | 🐛 1 | 🌐 Go | 📅 2026-12-02 - Ultra-light self-hosted metrics dashboard for small Spring Boot deployments. Polls Spring Boot Actuator directly, stores samples in SQLite, and runs as a single Go binary.
+* [KubeStellar Console](https://github.com/kubestellar/console) ⭐ 155 | 🐛 95 | 🌐 TypeScript | 📅 2026-12-02 - AI-powered multi-cluster Kubernetes dashboard with real-time observability across edge and cloud clusters, CNCF project integrations (Prometheus, Grafana, Istio, Falco, OPA), and 160+ monitoring cards.
 * [Grafana](https://grafana.com/oss/grafana/) - The first really good dashboard for displaying metrics.
 
 <!--lint ignore double-link-->
 
 * [Grafterm](https://github.com/slok/grafterm) ⭐ 1,147 | 🐛 11 | 🌐 Go | 📅 2022-06-10 - Visualize metrics dashboards on the terminal, like a simplified and minimalist version of Grafana for terminal.
 * [PromViz](https://github.com/nghialv/promviz) ⭐ 955 | 🐛 7 | 🌐 Go | 📅 2024-07-02 - Application that helps you visualize the traffic of your cluster from Prometheus data.
-* [Oxynote](https://github.com/oxynote/oxynote) ⭐ 717 | 🐛 118 | 🌐 Go | 📅 2026-12-01 - Self-hosted documentation workspace where pages embed live Prometheus charts next to the text explaining them, with draft review for runbooks.
+* [Oxynote](https://github.com/oxynote/oxynote) ⭐ 724 | 🐛 120 | 🌐 Go | 📅 2026-12-02 - Self-hosted documentation workspace where pages embed live Prometheus charts next to the text explaining them, with draft review for runbooks.
 * [Grizzly](https://github.com/grafana/grizzly) ⚠️ Archived - A utility for managing various observability resources with Jsonnet.
 * [PromPilot](https://github.com/ismailperim/prompilot) ⭐ 4 | 🐛 3 | 🌐 Python | 📅 2026-11-26 - Self-hosted assistant that turns natural-language requests into Prometheus dashboards and exports them as Grafana JSON.
 * [RKE2 observability pack](https://github.com/lbarrosby/rke2-observability-pack) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-07 - Grafana dashboards and Prometheus alerts for RKE2 clusters: control plane, embedded etcd and its snapshots, certificates, networking, ingress, and cost per namespace with or without OpenCost.
@@ -374,7 +374,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 <!--lint ignore double-link-->
 
 * [Zipkin](https://github.com/openzipkin/zipkin) ⭐ 17,482 | 🐛 176 | 🌐 Java | 📅 2026-11-18 - A distributed tracing system.
-* [Grafana Tempo](https://github.com/grafana/tempo) ⭐ 5,604 | 🐛 156 | 🌐 Go | 📅 2026-12-01 - Open source, easy-to-use and high-scale distributed tracing backend.
+* [Grafana Tempo](https://github.com/grafana/tempo) ⭐ 5,608 | 🐛 161 | 🌐 Go | 📅 2026-12-02 - Open source, easy-to-use and high-scale distributed tracing backend.
 * [Jaeger](https://www.jaegertracing.io/) - Monitor and troubleshoot transactions in complex distributed systems.
 
 <!--lint ignore double-link-->
@@ -389,9 +389,9 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ### Uptime
 
-* [Uptime Kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,095 | 🐛 875 | 🌐 JavaScript | 📅 2026-12-01 - Self-hosted uptime monitoring for HTTP(s), TCP, ping, DNS, push heartbeats and Docker containers, with status pages and notifications to 90+ services.
-* [BlueWave Uptime](https://github.com/bluewave-labs/bluewave-uptime) ⭐ 11,145 | 🐛 115 | 🌐 TypeScript | 📅 2026-12-01 - Open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time with beautiful visualizations.
-* [SiteWatcher](https://github.com/NikKurkov/sitewatcher) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Self-hosted website uptime and response-time monitoring with TLS certificate expiry, domain registration expiry, and public status pages.
+* [Uptime Kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,133 | 🐛 884 | 🌐 JavaScript | 📅 2026-12-02 - Self-hosted uptime monitoring for HTTP(s), TCP, ping, DNS, push heartbeats and Docker containers, with status pages and notifications to 90+ services.
+* [BlueWave Uptime](https://github.com/bluewave-labs/bluewave-uptime) ⭐ 11,151 | 🐛 115 | 🌐 TypeScript | 📅 2026-12-02 - Open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time with beautiful visualizations.
+* [SiteWatcher](https://github.com/NikKurkov/sitewatcher) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Self-hosted website uptime and response-time monitoring with TLS certificate expiry, domain registration expiry, and public status pages.
 * [gha-deadman](https://github.com/GeiserX/gha-deadman) ⭐ 2 | 🐛 0 | 🌐 Shell | 📅 2026-12-01 - Dead-man's switch that runs on GitHub Actions, free on a public repository. Probes a URL on a schedule from outside your network and sends Telegram alerts when it goes down, reminders while it stays down, and one on recovery.
 * [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20 - Open source, self-hostable aggregator of the official status pages of 250+ cloud and SaaS providers, with 90-day incident history and a keyless JSON API.
 * [API Status Check](https://apistatuscheck.com) - Free real-time status monitoring for 285 developer APIs across 29 categories, including AWS, Stripe, GitHub, and OpenAI. Track third-party API availability with alerts and status pages.
@@ -431,7 +431,7 @@ Tools for rocessing the system data.
 
 ### Processing
 
-* [Vector](https://github.com/timberio/vector) ⭐ 23,032 | 🐛 2,604 | 🌐 Rust | 📅 2026-12-01 - High-performance observability data router. It makes collecting, transforming, and sending logs, metrics, and events easy. It decouples data collection & routing from your services, giving you control and data ownership, among many other benefits.
+* [Vector](https://github.com/timberio/vector) ⭐ 23,046 | 🐛 2,607 | 🌐 Rust | 📅 2026-12-02 - High-performance observability data router. It makes collecting, transforming, and sending logs, metrics, and events easy. It decouples data collection & routing from your services, giving you control and data ownership, among many other benefits.
 * [Logstash](https://www.elastic.co/es/products/logstash) - Open source, server-side data processing pipeline that ingests data from a multitude of sources simultaneously, transforms it, and then sends it to your favorite "stash".
 * [Fluentd](https://www.fluentd.org/) - Open source data collector for unified logging layer.
 
@@ -440,7 +440,7 @@ Tools for rocessing the system data.
 * [secure-log2test](https://github.com/golikovichev/secure-log2test) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Python CLI that turns structured Kibana and Elasticsearch log exports into runnable pytest regression suites. Runs fully on-premises with no external API calls; auth headers and secret-looking body fields are redacted before output.
 * [MB3R Stack](https://github.com/MB3R-Lab/mb3r-stack) ⭐ 1 | 🐛 5 | 🌐 Python | 📅 2026-10-29 - Model-based resilience toolchain combining telemetry-driven topology discovery with virtual failure simulation for continuous resilience assessment and pre-release analysis.
 * [log10x-mcp](https://github.com/log-10x/log10x-mcp) ⭐ 1 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-24 - MCP server that ranks log patterns by volume and cost and plans compact, tier down or offload for the excess over each cap on Splunk, Datadog, Elasticsearch, CloudWatch and ClickHouse. Runs locally; read-only without an API key.
-* [LogReducer](https://github.com/hyperi-io/logreducer) ⭐ 0 | 🐛 2 | 🌐 Python | 📅 2026-11-27 - Reduces gigabytes of logs to a small sample. The sample keeps every log pattern and every error. CLI or Python library.
+* [LogReducer](https://github.com/hyperi-io/logreducer) ⭐ 0 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - Reduces gigabytes of logs to a small sample. The sample keeps every log pattern and every error. CLI or Python library.
 * [Haystack](https://expediadotcom.github.io/haystack/) - A resilient, scalable tracing and analysis system.
 * [Kapacitor](https://www.influxdata.com/time-series-platform/kapacitor/) - Real-time streaming data processing engine.
 * [Data Fusion Engine](https://hyperi.io/data-fusion-engine/) - Writes data from every source to ClickHouse with its context joined in. Has ready-to-use schemas, pipelines and dashboards. Runs in your environment.
@@ -448,7 +448,7 @@ Tools for rocessing the system data.
 ### Alerts
 
 * [Sloth](https://github.com/slok/sloth) ⭐ 2,582 | 🐛 22 | 🌐 Go | 📅 2026-10-28 - Easy and simple Prometheus SLO (service level objectives) generator.
-* [Pyrra](https://github.com/pyrra-dev/pyrra) ⭐ 1,579 | 🐛 82 | 🌐 Go | 📅 2026-12-01 - Kubernetes operator and UI that turns SLO definitions into Prometheus recording rules and multi-window, multi-burn-rate alerts.
+* [Pyrra](https://github.com/pyrra-dev/pyrra) ⭐ 1,580 | 🐛 83 | 🌐 Go | 📅 2026-12-02 - Kubernetes operator and UI that turns SLO definitions into Prometheus recording rules and multi-window, multi-burn-rate alerts.
 * [slo-burn-rate-alerts](https://github.com/oreondev/helm-charts/tree/main/charts/slo-burn-rate-alerts) ⭐ 0 | 🐛 5 | 🌐 Go Template | 📅 2026-11-05 - Helm chart that turns a list of SLOs into multi-window burn-rate alerts and recording rules for the Prometheus Operator.
 
 <!--lint ignore double-link-->
@@ -459,18 +459,18 @@ Tools for rocessing the system data.
 
 <!--lint ignore double-link-->
 
-* [Prometheus Alertmanager](https://github.com/prometheus/alertmanager) ⭐ 8,717 | 🐛 460 | 🌐 Go | 📅 2026-12-01 - Prometheus stack, Prometheus Alertmanager, written in go.
-* [Kapacitor](https://github.com/influxdata/kapacitor) ⭐ 2,379 | 🐛 832 | 🌐 Go | 📅 2026-11-16 - TICK stack, written in go.
+* [Prometheus Alertmanager](https://github.com/prometheus/alertmanager) ⭐ 8,718 | 🐛 462 | 🌐 Go | 📅 2026-12-01 - Prometheus stack, Prometheus Alertmanager, written in go.
+* [Kapacitor](https://github.com/influxdata/kapacitor) ⭐ 2,379 | 🐛 832 | 🌐 Go | 📅 2026-12-02 - TICK stack, written in go.
 * [Haystack](https://expediadotcom.github.io/haystack/) - A resilient, scalable tracing and analysis system.
 * [X-Pack](https://www.elastic.co/cn/products/x-pack) - Elastic stack.
 
 <!--lint ignore double-link-->
 
-* [Nightingale](https://github.com/ccfos/nightingale) ⭐ 13,533 | 🐛 214 | 🌐 Go | 📅 2026-12-01 - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
+* [Nightingale](https://github.com/ccfos/nightingale) ⭐ 13,541 | 🐛 214 | 🌐 Go | 📅 2026-12-02 - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
 
 * [Seyren](https://github.com/scobal/seyren) ⭐ 860 | 🐛 59 | 🌐 Java | 📅 2022-12-16 - An alerting dashboard for Graphite.
 
-* [NthLayer](https://github.com/rsionnach/nthlayer) ⭐ 17 | 🐛 30 | 🌐 Python | 📅 2026-12-01 - Reliability requirements as code. Generates Grafana dashboards, Prometheus alerts, SLOs, and PagerDuty configs from service.yaml. Includes deployment gates that block deploys when error budget is exhausted.
+* [NthLayer](https://github.com/rsionnach/nthlayer) ⭐ 17 | 🐛 32 | 🌐 Python | 📅 2026-12-02 - Reliability requirements as code. Generates Grafana dashboards, Prometheus alerts, SLOs, and PagerDuty configs from service.yaml. Includes deployment gates that block deploys when error budget is exhausted.
 
 * [dead-mans-switch](https://github.com/jimy-r/dead-mans-switch) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-11-06 - Sentinel-freshness checker for scheduled jobs that alerts on missing success instead of on errors.
 
@@ -496,15 +496,15 @@ Tools for rocessing the system data.
 
 * [Odin](https://github.com/theycallmemac/odin) ⭐ 483 | 🐛 46 | 🌐 Go | 📅 2023-12-08 - A programmable, observable and distributed job orchestration system.
 * [prometheus-am-executor](https://github.com/imgix/prometheus-am-executor) ⚠️ Archived - HTTP server that receives alerts from the Prometheus Alertmanager and executes a given command with alert details set as environment variables.
-* [Akmatori](https://github.com/akmatori/akmatori) ⭐ 62 | 🐛 26 | 🌐 Go | 📅 2026-12-01 - Open source (Apache-2.0), self-hosted AIOps platform that receives alerts from Alertmanager, PagerDuty, Grafana, Datadog and Zabbix webhooks, runs an LLM agent investigation through tools such as SSH, Kubernetes and VictoriaMetrics, and puts risky remediation actions behind approval in the UI or Slack.
+* [Akmatori](https://github.com/akmatori/akmatori) ⭐ 63 | 🐛 30 | 🌐 Go | 📅 2026-12-02 - Open source (Apache-2.0), self-hosted AIOps platform that receives alerts from Alertmanager, PagerDuty, Grafana, Datadog and Zabbix webhooks, runs an LLM agent investigation through tools such as SSH, Kubernetes and VictoriaMetrics, and puts risky remediation actions behind approval in the UI or Slack.
 
 ### Anomalies Detection
 
 * [Chaos Genius](https://github.com/chaos-genius/chaos_genius) ⚠️ Archived - ML powered analytics engine for anomaly/outlier detection and root cause analysis.
 * [Anomaly Detection in Prometheus Metrics](https://github.com/AICoE/prometheus-anomaly-detector) ⚠️ Archived - Prototype for a Prometheus Anomaly Detector (PAD) which can be deployed on OpenShift. The PAD is a framework to deploy a metric prediction model to detect anomalies in prometheus metrics.
 * [Project Scorpio](https://github.com/AICoE/log-anomaly-detector) ⚠️ Archived - Log Anomaly Detector.
-* [PySAD](https://github.com/selimfirat/pysad) ⭐ 322 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Python library for anomaly detection on streaming data, with online detectors that update one sample at a time.
-* [observability-mcp](https://github.com/ThoTischner/observability-mcp) ⭐ 7 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - Cross-signal anomaly detection (z-score) over Prometheus metrics and Loki logs, exposed to AI agents through the Model Context Protocol. Pluggable connectors for additional backends, weighted health scoring, Web UI, and an ArtifactHub-listed Helm chart.
+* [PySAD](https://github.com/selimfirat/pysad) ⭐ 323 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - Python library for anomaly detection on streaming data, with online detectors that update one sample at a time.
+* [observability-mcp](https://github.com/ThoTischner/observability-mcp) ⭐ 7 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-02 - Cross-signal anomaly detection (z-score) over Prometheus metrics and Loki logs, exposed to AI agents through the Model Context Protocol. Pluggable connectors for additional backends, weighted health scoring, Web UI, and an ArtifactHub-listed Helm chart.
 * [Banshee](https://github.com/bbotte/banshee-detection_system) ⭐ 2 | 🐛 0 | 🌐 Go | 📅 2016-04-22 - Real-time anomalies(outliers) detection system for periodic metrics.
 * [Failure Mode and Effects Analysis (FMEA)](https://asq.org/quality-resources/fmea) - Documents current knowledge and actions about the risks of failures, for use in continuous improvement.
 * [Prophet](https://facebook.github.io/prophet/) - Forecasting procedure implemented in R and Python. It is fast and provides completely automated forecasts that can be tuned by hand by data scientists and analysts.
@@ -517,24 +517,24 @@ As LLMs and AI agents become core to modern applications, observability for thes
 
 ### Platforms
 
-* [Langfuse](https://github.com/langfuse/langfuse) ⭐ 38,070 | 🐛 1,256 | 🌐 TypeScript | 📅 2026-12-01 - Open source LLM engineering platform for observability, metrics, evals, prompt management and datasets. Integrates with OpenTelemetry, LangChain, OpenAI SDK, LiteLLM, and more.
-* [Opik](https://github.com/comet-ml/opik) ⭐ 23,537 | 🐛 228 | 🌐 Java | 📅 2026-12-01 - Debug, evaluate, and monitor LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
-* [Arize Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,509 | 🐛 1,313 | 🌐 Python | 📅 2026-12-01 - Open-source AI observability platform for tracing, evaluation, datasets, experiments, prompt management and playground. Built on OpenTelemetry with Python and TypeScript support.
-* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,140 | 🐛 1,712 | 🌐 Go | 📅 2026-12-01 - Go-native, OpenAI-compatible AI gateway with multi-provider routing, automatic failover, load balancing, and built-in logs, metrics, and tracing for LLM applications.
-* [Helicone](https://github.com/Helicone/helicone) ⭐ 6,296 | 🐛 200 | 🌐 TypeScript | 📅 2026-11-26 - Open source LLM observability platform and AI Gateway. One line of code to monitor, evaluate, and experiment across 100+ providers.
-* [Agenta](https://github.com/Agenta-AI/agenta) ⭐ 4,955 | 🐛 314 | 🌐 TypeScript | 📅 2026-12-01 - Open-source LLMOps platform for prompt playground, prompt management, LLM evaluation, and observability.
-* [Latitude](https://github.com/latitude-dev/latitude-llm) ⭐ 4,762 | 🐛 38 | 🌐 TypeScript | 📅 2026-12-01 - Open-source LLM observability and evaluation platform. Traces, monitors, and evaluates AI agents in production, clusters failures into issues, and generates evals from real-world failures. Built on OpenTelemetry with OpenInference and OpenLLMetry support.
-* [Pydantic Logfire](https://github.com/pydantic/logfire) ⭐ 4,574 | 🐛 255 | 🌐 Python | 📅 2026-12-01 - AI observability platform for production LLM and agent systems. Built on OpenTelemetry with first-class Pydantic AI support.
-* [Laminar](https://github.com/lmnr-ai/lmnr) ⭐ 3,534 | 🐛 198 | 🌐 TypeScript | 📅 2026-12-01 - Open-source observability and analytics platform purpose-built for AI agents. Built in Rust for performance.
-* [OpenLIT](https://github.com/openlit/openlit) ⭐ 3,123 | 🐛 167 | 🌐 TypeScript | 📅 2026-12-01 - OTel-native observability and evals for LLMs and GPUs.
-* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,264 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 - Record, replay and fork runs of coding agents (Claude Code, Codex, opencode, Qwen Code, Cursor and others). Captures below the harness at the process and socket boundary, so model traffic, shell exit codes, per-turn file changes and MCP JSON-RPC share one timeline. Replays a recording offline with the network off, or forks it from a checkpoint onto a different model. Node, Apache-2.0.
-* [Langtrace](https://github.com/Scale3-Labs/langtrace) ⭐ 1,238 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-17 - Open source OpenTelemetry-based observability for LLM applications.
-* [Speakeasy control plane](https://github.com/speakeasy-api/gram) ⭐ 282 | 🐛 295 | 🌐 Go | 📅 2026-12-01 - MCP gateway and agent observability platform with tool-call audit logs, identity-enriched telemetry, and OpenTelemetry ingestion and export.
-* [Heron](https://github.com/Netis/heron) ⭐ 105 | 🐛 1 | 🌐 Rust | 📅 2026-11-30 - Passive, SDK-free observability for LLM and agent traffic. Reconstructs agent turns and service topology from post-TLS HTTP on the wire — no SDK and no proxy in the request path. Decodes OpenAI/Anthropic/Gemini, folds multi-leg proxy hops, auto-classifies vLLM/SGLang/Ollama backends. Single static binary with embedded console, Apache-2.0.
-* [Nika](https://github.com/supernovae-st/nika) ⭐ 101 | 🐛 45 | 🌐 Rust | 📅 2026-12-01 - Workflow engine for AI where observability is built into the runtime: every run emits a typed event stream and a hash-chained, tamper-evident trace (`nika trace verify` · `nika trace show`), with static cost floors before the run and per-task cost rows after. Local-first, single Rust binary, AGPL.
+* [Langfuse](https://github.com/langfuse/langfuse) ⭐ 38,126 | 🐛 1,245 | 🌐 TypeScript | 📅 2026-12-02 - Open source LLM engineering platform for observability, metrics, evals, prompt management and datasets. Integrates with OpenTelemetry, LangChain, OpenAI SDK, LiteLLM, and more.
+* [Opik](https://github.com/comet-ml/opik) ⭐ 23,550 | 🐛 246 | 🌐 Java | 📅 2026-12-02 - Debug, evaluate, and monitor LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+* [Arize Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,524 | 🐛 1,261 | 🌐 Python | 📅 2026-12-02 - Open-source AI observability platform for tracing, evaluation, datasets, experiments, prompt management and playground. Built on OpenTelemetry with Python and TypeScript support.
+* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,166 | 🐛 1,721 | 🌐 Go | 📅 2026-12-02 - Go-native, OpenAI-compatible AI gateway with multi-provider routing, automatic failover, load balancing, and built-in logs, metrics, and tracing for LLM applications.
+* [Helicone](https://github.com/Helicone/helicone) ⭐ 6,301 | 🐛 201 | 🌐 TypeScript | 📅 2026-11-26 - Open source LLM observability platform and AI Gateway. One line of code to monitor, evaluate, and experiment across 100+ providers.
+* [Agenta](https://github.com/Agenta-AI/agenta) ⭐ 4,960 | 🐛 302 | 🌐 TypeScript | 📅 2026-12-02 - Open-source LLMOps platform for prompt playground, prompt management, LLM evaluation, and observability.
+* [Latitude](https://github.com/latitude-dev/latitude-llm) ⭐ 4,764 | 🐛 41 | 🌐 TypeScript | 📅 2026-12-02 - Open-source LLM observability and evaluation platform. Traces, monitors, and evaluates AI agents in production, clusters failures into issues, and generates evals from real-world failures. Built on OpenTelemetry with OpenInference and OpenLLMetry support.
+* [Pydantic Logfire](https://github.com/pydantic/logfire) ⭐ 4,576 | 🐛 247 | 🌐 Python | 📅 2026-12-02 - AI observability platform for production LLM and agent systems. Built on OpenTelemetry with first-class Pydantic AI support.
+* [Laminar](https://github.com/lmnr-ai/lmnr) ⭐ 3,540 | 🐛 203 | 🌐 TypeScript | 📅 2026-12-02 - Open-source observability and analytics platform purpose-built for AI agents. Built in Rust for performance.
+* [OpenLIT](https://github.com/openlit/openlit) ⭐ 3,127 | 🐛 173 | 🌐 TypeScript | 📅 2026-12-02 - OTel-native observability and evals for LLMs and GPUs.
+* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,269 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 - Record, replay and fork runs of coding agents (Claude Code, Codex, opencode, Qwen Code, Cursor and others). Captures below the harness at the process and socket boundary, so model traffic, shell exit codes, per-turn file changes and MCP JSON-RPC share one timeline. Replays a recording offline with the network off, or forks it from a checkpoint onto a different model. Node, Apache-2.0.
+* [Langtrace](https://github.com/Scale3-Labs/langtrace) ⭐ 1,239 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-17 - Open source OpenTelemetry-based observability for LLM applications.
+* [Speakeasy control plane](https://github.com/speakeasy-api/gram) ⭐ 282 | 🐛 281 | 🌐 Go | 📅 2026-12-02 - MCP gateway and agent observability platform with tool-call audit logs, identity-enriched telemetry, and OpenTelemetry ingestion and export.
+* [Heron](https://github.com/Netis/heron) ⭐ 112 | 🐛 1 | 🌐 Rust | 📅 2026-11-30 - Passive, SDK-free observability for LLM and agent traffic. Reconstructs agent turns and service topology from post-TLS HTTP on the wire — no SDK and no proxy in the request path. Decodes OpenAI/Anthropic/Gemini, folds multi-leg proxy hops, auto-classifies vLLM/SGLang/Ollama backends. Single static binary with embedded console, Apache-2.0.
+* [Nika](https://github.com/supernovae-st/nika) ⭐ 101 | 🐛 36 | 🌐 Rust | 📅 2026-12-02 - Workflow engine for AI where observability is built into the runtime: every run emits a typed event stream and a hash-chained, tamper-evident trace (`nika trace verify` · `nika trace show`), with static cost floors before the run and per-task cost rows after. Local-first, single Rust binary, AGPL.
 * [SourceryKit](https://github.com/ProvablyAI/sourcerykit) ⭐ 21 | 🐛 14 | 🌐 Python | 📅 2026-12-01 - Observability and governance for AI agent egress. Logs every outbound request and MCP handoff and verifies each against a source of truth with a zero-knowledge proof, blocking anything not on the trusted allow-list. Python SDK (source-available) with a hosted verification backend.
 * [Vessel](https://github.com/spenceclark/Vessel) ⭐ 8 | 🐛 6 | 🌐 C# | 📅 2026-11-30 - Local-first reverse proxy for LLM traffic (Ollama, OpenAI-compatible, Anthropic Messages). Captures requests and responses byte-for-byte to local SQLite with full-text search, TTFT and token metrics, warnings for truncation, cold loads and fumbled tool calls, and replay across models. No SDK; single binary.
-* [Lookspan](https://github.com/JoniMartin27/lookspan) ⭐ 7 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Local-first observability for AI agents. One command (`npx lookspan`) runs a dashboard with traces, a timeline/waterfall view, cost tracking, replay & LLM-as-judge, and datasets. MCP-native, with OpenAI/Anthropic drop-ins and an OpenTelemetry receiver — all data stays on your machine.
+* [Lookspan](https://github.com/JoniMartin27/lookspan) ⭐ 7 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02 - Local-first observability for AI agents. One command (`npx lookspan`) runs a dashboard with traces, a timeline/waterfall view, cost tracking, replay & LLM-as-judge, and datasets. MCP-native, with OpenAI/Anthropic drop-ins and an OpenTelemetry receiver — all data stays on your machine.
 * [Vobo](https://github.com/getbeton/vobo) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-09 - Open-source human review for AI output. Anchored comments and a hashed evidence chain. Self-hostable.
 * [Seerlens](https://github.com/eladser/seerlens) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-12-01 - Local-first, .NET-first observability and evals for LLM apps. Live tracing, cost in dollars against a budget, CI-gateable evals, and agent/MCP tool-call scoring. Built on OpenTelemetry with .NET, Python and JS SDKs.
 * [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) ⭐ 2 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-02 - Isolated evaluation layer for agent runs. Normalizes every case into one attempt contract, runs each candidate in a private fresh-repository workspace, and evaluates retained evidence with ordered deterministic and/or LLM profiles; workspace receipts, repository manifests, and terminals stay hash-linked, and records are immutable. Installs via npm as @yylo/benchmark.
@@ -549,20 +549,20 @@ As LLMs and AI agents become core to modern applications, observability for thes
 
 ### Instrumentation & SDKs
 
-* [OpenLLMetry](https://github.com/traceloop/openllmetry) ⭐ 7,563 | 🐛 882 | 🌐 Python | 📅 2026-12-01 - Open-source observability for LLM applications, based on OpenTelemetry.
+* [OpenLLMetry](https://github.com/traceloop/openllmetry) ⭐ 7,564 | 🐛 887 | 🌐 Python | 📅 2026-12-02 - Open-source observability for LLM applications, based on OpenTelemetry.
 * [MyScale Telemetry](https://github.com/myscale/myscale-telemetry) ⭐ 55 | 🐛 4 | 🌐 Python | 📅 2025-01-02 - Tool designed to enhance the observability of LLM applications by capturing trace data from LangChain-based applications and storing it in MyScaleDB or ClickHouse.
-* [BrowserTrace](https://github.com/aaronlab/browsertrace) ⭐ 6 | 🐛 18 | 🌐 Python | 📅 2026-05-14 - Local-first trace viewer for AI browser-agent failures, capturing screenshots, URLs, actions, model I/O, status, errors, and public-safe HTML exports.
-* [spantruth](https://github.com/Plexito-de/spantruth) ⭐ 5 | 🐛 11 | 🌐 Python | 📅 2026-12-01 - Checks whether LLM instrumentation reports the truth. A local fake provider serves OpenAI and Anthropic responses, including streams, prompt-cache hits, 429s and dropped connections, to OpenLLMetry, OpenInference and the OpenTelemetry GenAI instrumentation, and spantruth compares the token counts, models and errors on their spans, and whether each span ends, with what was sent. Apache-2.0.
+* [BrowserTrace](https://github.com/aaronlab/browsertrace) ⭐ 6 | 🐛 19 | 🌐 Python | 📅 2026-05-14 - Local-first trace viewer for AI browser-agent failures, capturing screenshots, URLs, actions, model I/O, status, errors, and public-safe HTML exports.
+* [spantruth](https://github.com/Plexito-de/spantruth) ⭐ 5 | 🐛 11 | 🌐 Python | 📅 2026-12-02 - Checks whether LLM instrumentation reports the truth. A local fake provider serves OpenAI and Anthropic responses, including streams, prompt-cache hits, 429s and dropped connections, to OpenLLMetry, OpenInference and the OpenTelemetry GenAI instrumentation, and spantruth compares the token counts, models and errors on their spans, and whether each span ends, with what was sent. Apache-2.0.
 * [Cognipeer Observability](https://github.com/Cognipeer/cognipeer-observability) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-12 - Python and TypeScript packages that send traces, tool calls, token usage, cost and latency from agent frameworks such as LangChain, LangGraph and OpenAI Agents, and from OpenTelemetry-instrumented agents, to Cognipeer Console.
 
 ### Cost & Usage Tracking
 
-* [Manifest](https://github.com/mnfst/manifest) ⭐ 7,668 | 🐛 55 | 🌐 TypeScript | 📅 2026-11-30 - Open-source real-time cost observability for AI agents. Tracks tokens, costs, messages, and model usage. Self-hostable, privacy-focused, and OTLP-native.
-* [onWatch](https://github.com/onllm-dev/onwatch) ⭐ 778 | 🐛 14 | 🌐 Go | 📅 2026-11-26 - Open-source Go CLI that tracks AI API quota usage across 7 providers. Background daemon with SQLite storage, Material Design 3 web dashboard, and zero telemetry.
+* [Manifest](https://github.com/mnfst/manifest) ⭐ 7,670 | 🐛 55 | 🌐 TypeScript | 📅 2026-12-02 - Open-source real-time cost observability for AI agents. Tracks tokens, costs, messages, and model usage. Self-hostable, privacy-focused, and OTLP-native.
+* [onWatch](https://github.com/onllm-dev/onwatch) ⭐ 778 | 🐛 11 | 🌐 Go | 📅 2026-12-02 - Open-source Go CLI that tracks AI API quota usage across 7 providers. Background daemon with SQLite storage, Material Design 3 web dashboard, and zero telemetry.
 * [agenttrace](https://github.com/luoyuctl/agenttrace) ⭐ 159 | 🐛 5 | 🌐 Rust | 📅 2026-11-30 - TUI observability for AI coding agents. Tracks cost, tokens, tool failures, anomalies, health, and CI gates across Claude Code, Codex, Gemini CLI, Aider, and Cursor exports.
 * [ax](https://github.com/Necmttn/ax) ⭐ 124 | 🐛 68 | 🌐 TypeScript | 📅 2026-11-28 - Local telemetry for AI coding agents.
-* [Preflight](https://github.com/newrelic-experimental/preflight) ⭐ 68 | 🐛 83 | 🌐 TypeScript | 📅 2026-12-01 - Local-first observability for AI coding assistants. Captures every tool call (reads, edits, commands, searches), tracks USD cost per session/day/week and per model, scores efficiency, and detects anti-patterns (re-reads, blind edits, stuck loops) on a live local dashboard. Offline by default, Apache-2.0; optional New Relic backend for team rollups and alerting. Works with Claude Code, Cursor, Windsurf, Copilot, Zed, Continue.dev, and Amazon Q.
-* [Caprock](https://github.com/dspv/caprock) ⭐ 56 | 🐛 9 | 🌐 Go | 📅 2026-12-01 - Local dashboard for Claude Code, Codex, OpenCode and Gemini CLI sessions. Shows live activity, token cost per repository and per model at API list prices, the 5-hour and weekly plan-limit windows, and alerts when a session repeats the same tool call; everything the agent wrote is searchable across sessions. Single Go binary with SQLite, loopback only, no telemetry, Apache-2.0.
+* [Preflight](https://github.com/newrelic-experimental/preflight) ⭐ 69 | 🐛 103 | 🌐 TypeScript | 📅 2026-12-02 - Local-first observability for AI coding assistants. Captures every tool call (reads, edits, commands, searches), tracks USD cost per session/day/week and per model, scores efficiency, and detects anti-patterns (re-reads, blind edits, stuck loops) on a live local dashboard. Offline by default, Apache-2.0; optional New Relic backend for team rollups and alerting. Works with Claude Code, Cursor, Windsurf, Copilot, Zed, Continue.dev, and Amazon Q.
+* [Caprock](https://github.com/dspv/caprock) ⭐ 58 | 🐛 10 | 🌐 Go | 📅 2026-12-02 - Local dashboard for Claude Code, Codex, OpenCode and Gemini CLI sessions. Shows live activity, token cost per repository and per model at API list prices, the 5-hour and weekly plan-limit windows, and alerts when a session repeats the same tool call; everything the agent wrote is searchable across sessions. Single Go binary with SQLite, loopback only, no telemetry, Apache-2.0.
 * [burn0](https://github.com/burn0-dev/burn0) ⭐ 45 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-06 - Open-source Node.js cost observability with one import. Auto-detects and tracks per-request costs for 50+ services (LLMs, SaaS, databases) via HTTP interception. Sub-millisecond overhead, local-first with optional cloud dashboard.
 * [whatbroke](https://github.com/arthi-arumugam-git/whatbroke) ⭐ 21 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-28 - CLI that diffs an AI agent's behavior between two runs: dropped or added tool calls, changed arguments and outputs, cost and latency. Imports OTLP GenAI span exports, Langfuse and LangSmith dumps. npx-installable, MIT.
 * [Aether](https://github.com/connectchiragg/aether) ⭐ 10 | 🐛 0 | 🌐 Rust | 📅 2026-09-12 - Local observability TUI for Claude Code and Codex. Tracks context, cost, tokens, duration, tools, compactions, agents, code changes, and per-request input attribution from provider-local session files.
@@ -573,20 +573,20 @@ As LLMs and AI agents become core to modern applications, observability for thes
 
 As GPU workloads become central to AI/ML production systems, observability at the GPU level has emerged as a discipline of its own. Unlike traditional APM, GPU observability focuses on **CUDA tracing**, **causal chain analysis** linking host kernel events to GPU latency, and **zero-config eBPF instrumentation** for always-on production use.
 
-* [NVTOP](https://github.com/Syllo/nvtop) ⭐ 11,187 | 🐛 91 | 🌐 C | 📅 2026-12-01 - Task monitor for GPUs and accelerators, similar to htop. Multi-vendor support: NVIDIA, AMD, Intel, Apple, Huawei Ascend, Qualcomm Adreno and more.
-* [nvitop](https://github.com/XuehaiPan/nvitop) ⭐ 7,271 | 🐛 25 | 🌐 Python | 📅 2026-11-12 - Interactive NVIDIA GPU process viewer with rich Python API. Ships nvitop-exporter for Prometheus metrics and Grafana dashboards, plus ResourceMetricCollector API for custom monitoring and ML framework callbacks.
-* [NVIDIA DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter) ⭐ 1,946 | 🐛 128 | 🌐 Go | 📅 2026-12-01 - Official NVIDIA Prometheus exporter for GPU metrics via DCGM. Kubernetes-native with Helm support, Grafana dashboards, per-process GPU metrics, MIG support, and TLS/auth.
-* [nvidia\_gpu\_exporter](https://github.com/utkuozdemir/nvidia_gpu_exporter) ⭐ 1,605 | 🐛 5 | 🌐 Go | 📅 2026-12-01 - Lightweight Prometheus exporter for NVIDIA GPUs using nvidia-smi. No DCGM or C bindings required. Works on Linux and Windows with auto-discovered metric fields and Grafana dashboard.
-* [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) ⭐ 243 | 🐛 36 | 🌐 Python | 📅 2026-12-01 - Self-hosted dashboard that shows which Docker container is actually holding the GPU - per-container VRAM attribution, not just total utilization. Also covers host vitals, Docker health, systemd services, and multiple machines over SSH. MIT license.
-* [piqc](https://github.com/paralleliq/piqc) ⭐ 31 | 🐛 12 | 🌐 Python | 📅 2026-11-01 - Model-aware GPU waste scanner for Kubernetes inference clusters. Detects tier misplacement, idle capacity, OOM risk, and CPU:GPU imbalance, each quantified in dollars. Read-only, deploys as a Kubernetes Job.
+* [NVTOP](https://github.com/Syllo/nvtop) ⭐ 11,190 | 🐛 93 | 🌐 C | 📅 2026-12-01 - Task monitor for GPUs and accelerators, similar to htop. Multi-vendor support: NVIDIA, AMD, Intel, Apple, Huawei Ascend, Qualcomm Adreno and more.
+* [nvitop](https://github.com/XuehaiPan/nvitop) ⭐ 7,274 | 🐛 25 | 🌐 Python | 📅 2026-12-02 - Interactive NVIDIA GPU process viewer with rich Python API. Ships nvitop-exporter for Prometheus metrics and Grafana dashboards, plus ResourceMetricCollector API for custom monitoring and ML framework callbacks.
+* [NVIDIA DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter) ⭐ 1,948 | 🐛 129 | 🌐 Go | 📅 2026-12-01 - Official NVIDIA Prometheus exporter for GPU metrics via DCGM. Kubernetes-native with Helm support, Grafana dashboards, per-process GPU metrics, MIG support, and TLS/auth.
+* [nvidia\_gpu\_exporter](https://github.com/utkuozdemir/nvidia_gpu_exporter) ⭐ 1,606 | 🐛 7 | 🌐 Go | 📅 2026-12-02 - Lightweight Prometheus exporter for NVIDIA GPUs using nvidia-smi. No DCGM or C bindings required. Works on Linux and Windows with auto-discovered metric fields and Grafana dashboard.
+* [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) ⭐ 246 | 🐛 36 | 🌐 Python | 📅 2026-12-02 - Self-hosted dashboard that shows which Docker container is actually holding the GPU - per-container VRAM attribution, not just total utilization. Also covers host vitals, Docker health, systemd services, and multiple machines over SSH. MIT license.
+* [piqc](https://github.com/paralleliq/piqc) ⭐ 31 | 🐛 16 | 🌐 Python | 📅 2026-12-02 - Model-aware GPU waste scanner for Kubernetes inference clusters. Detects tier misplacement, idle capacity, OOM risk, and CPU:GPU imbalance, each quantified in dollars. Read-only, deploys as a Kubernetes Job.
 * [AI observability pack](https://github.com/lbarrosby/ai-observability-pack) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-07 - Grafana dashboards, Prometheus alerts and Zabbix templates for self-hosted AI inference: vLLM, SGLang, llama.cpp, TEI, Triton, NVIDIA DCGM, Volcano, KServe, Ray Serve, LiteLLM, Qdrant and Weaviate.
 * [Denpex Xid reference](https://denpex.com/xid) - NVIDIA Xid lookup and evidence checks for GPU incident investigation, with links to vendor guidance.
 
 ## 12. Application Performance Monitoring Solutions (APM)
 
-* [Zabbix](https://github.com/zabbix/zabbix) ⭐ 6,638 | 🐛 115 | 🌐 Go Template | 📅 2026-12-01 - Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.
-* [DeepFlow](https://github.com/deepflowio/deepflow) ⭐ 4,334 | 🐛 305 | 🌐 Go | 📅 2026-11-27 - Implemented Zero Code data collection with eBPF for metrics, distributed tracing, request logs and function profiling, and is further integrated with SmartEncoding to achieve Full Stack correlation and efficient access to all observability data.
-* [DataBuff](https://github.com/databufflabs/databuff) ⭐ 729 | 🐛 12 | 🌐 Java | 📅 2026-10-06 - Open-source AI-native OpenTelemetry APM with an LLM-powered multi-agent workspace for querying traces, service topology, RED metrics, and alerts in natural language.
+* [Zabbix](https://github.com/zabbix/zabbix) ⭐ 6,639 | 🐛 115 | 🌐 Go Template | 📅 2026-12-02 - Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.
+* [DeepFlow](https://github.com/deepflowio/deepflow) ⭐ 4,333 | 🐛 305 | 🌐 Go | 📅 2026-12-02 - Implemented Zero Code data collection with eBPF for metrics, distributed tracing, request logs and function profiling, and is further integrated with SmartEncoding to achieve Full Stack correlation and efficient access to all observability data.
+* [DataBuff](https://github.com/databufflabs/databuff) ⭐ 728 | 🐛 12 | 🌐 Java | 📅 2026-10-06 - Open-source AI-native OpenTelemetry APM with an LLM-powered multi-agent workspace for querying traces, service topology, RED metrics, and alerts in natural language.
 * [servicenow - Cloud Observability](https://www.servicenow.com/products/observability.html) - Gain AI-powered insights to detect and quickly respond to changes in cloud-native and monolithic applications.
 * [coroot](https://coroot.com/) - Open-source eBPF-based observability tool that turns telemetry data into actionable insights, helping you identify and resolve application issues quickly.
 * [robusta](https://home.robusta.dev/) - Unified Kubernetes  monitoring, observability, and operations.
@@ -597,11 +597,11 @@ As GPU workloads become central to AI/ML production systems, observability at th
 
 <!--lint ignore double-link-->
 
-* [SigNoz](https://github.com/SigNoz/signoz) ⭐ 32,774 | 🐛 1,667 | 🌐 TypeScript | 📅 2026-12-01 - Monitor your applications and troubleshoot problems in your deployed applications, an open-source alternative to DataDog, New Relic, etc.
-* [OpenObserve](https://github.com/openobserve/openobserve) ⭐ 23,241 | 🐛 293 | 🌐 TypeScript | 📅 2026-12-01 - Open source observability platform for logs, metrics, traces and RUM, shipped as a single binary that stores data as Parquet on object storage.
-* [Pinpoint](https://github.com/pinpoint-apm/pinpoint) ⭐ 13,875 | 🐛 472 | 🌐 Java | 📅 2026-12-01 - APM (Application Performance Management) tool for large-scale distributed systems written in Java / PHP/PYTHON.
+* [SigNoz](https://github.com/SigNoz/signoz) ⭐ 32,779 | 🐛 1,665 | 🌐 TypeScript | 📅 2026-12-02 - Monitor your applications and troubleshoot problems in your deployed applications, an open-source alternative to DataDog, New Relic, etc.
+* [OpenObserve](https://github.com/openobserve/openobserve) ⭐ 23,254 | 🐛 294 | 🌐 TypeScript | 📅 2026-12-02 - Open source observability platform for logs, metrics, traces and RUM, shipped as a single binary that stores data as Parquet on object storage.
+* [Pinpoint](https://github.com/pinpoint-apm/pinpoint) ⭐ 13,877 | 🐛 470 | 🌐 Java | 📅 2026-12-02 - APM (Application Performance Management) tool for large-scale distributed systems written in Java / PHP/PYTHON.
 * [Falcon Plus](https://github.com/open-falcon/falcon-plus) ⚠️ Archived - An open-source and enterprise-level monitoring system.
-* [Hubble](https://github.com/cilium/hubble) ⭐ 4,402 | 🐛 44 | 🌐 Makefile | 📅 2026-12-01 - Network, Service & Security Observability for Kubernetes.
+* [Hubble](https://github.com/cilium/hubble) ⭐ 4,403 | 🐛 43 | 🌐 Makefile | 📅 2026-12-02 - Network, Service & Security Observability for Kubernetes.
 * [Datav](https://github.com/datav-io/datav) ⭐ 3,961 | 🐛 46 | 🌐 TypeScript | 📅 2025-03-04 - A modern apm solution for enterprise, an open-source alternative to DataDog, New Relic, etc.
 * [Scouter](https://github.com/scouter-project/scouter) ⭐ 2,180 | 🐛 19 | 🌐 Java | 📅 2026-11-01 - Open source APM (Application Performance Management) tool.
 * [Cloudprober](https://github.com/google/cloudprober) ⚠️ Archived - An active monitoring software to detect failures before your customers do.
@@ -641,13 +641,13 @@ As GPU workloads become central to AI/ML production systems, observability at th
 
 <!--lint ignore double-link-->
 
-* [rrweb](https://github.com/rrweb-io/rrweb) ⭐ 20,522 | 🐛 463 | 🌐 TypeScript | 📅 2026-12-01 - Open-source session replay library that records the DOM and user interactions as a typed JSON event stream and replays them. Powers the session replay features of Sentry, PostHog, Amplitude, and Highlight.
+* [rrweb](https://github.com/rrweb-io/rrweb) ⭐ 20,524 | 🐛 464 | 🌐 TypeScript | 📅 2026-12-02 - Open-source session replay library that records the DOM and user interactions as a typed JSON event stream and replays them. Powers the session replay features of Sentry, PostHog, Amplitude, and Highlight.
 * [Micromegas](https://github.com/madesroches/micromegas) ⭐ 58 | 🐛 74 | 🌐 Rust | 📅 2026-11-27 - Unified observability stack for logs, metrics and traces: low-overhead instrumentation, OTLP ingestion to Parquet, SQL analytics via DataFusion and FlightSQL, and Grafana or notebook front ends.
-* [Gotcha](https://github.com/OtezVikentiy/gotcha) ⭐ 45 | 🐛 0 | 🌐 Go | 📅 2026-11-29 - Self-hosted error tracking, distributed tracing, metrics, logs, profiling and uptime monitoring in a single Go binary on top of PostgreSQL and ClickHouse; accepts Sentry SDK and OTLP protocols. Apache-2.0.
+* [Gotcha](https://github.com/OtezVikentiy/gotcha) ⭐ 46 | 🐛 0 | 🌐 Go | 📅 2026-11-29 - Self-hosted error tracking, distributed tracing, metrics, logs, profiling and uptime monitoring in a single Go binary on top of PostgreSQL and ClickHouse; accepts Sentry SDK and OTLP protocols. Apache-2.0.
 * [Telemetry Tracker](https://github.com/Telemetry-Tracker/telemetry-tracker) ⭐ 35 | 🐛 63 | 🌐 TypeScript | 📅 2026-11-20 - Open-source, self-hostable error tracker for side projects and small teams, with grouped errors, source maps and alerts.
-* [GenClass Runtime](https://github.com/genclass-dev/GenClass) ⭐ 12 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 - Open-source browser library that reports race conditions in web apps while they happen (stale responses landing over newer data, duplicate submits, failure storms), each with its evidence, using a small on-device model; report-only by default. Anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with `telemetry: false`.
+* [GenClass Runtime](https://github.com/genclass-dev/GenClass) ⭐ 12 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01 - Open-source browser library that reports race conditions in web apps while they happen (stale responses landing over newer data, duplicate submits, failure storms), each with its evidence, using a small on-device model; report-only by default. Anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with `telemetry: false`.
 * [Replayowl](https://github.com/replayowl/replayowl) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-22 - Open-source, self-hosted session replay that records DOM changes, masked input and console errors; the server runs as one Cloudflare Worker or one Node process and keeps recordings in your own S3-compatible bucket.
-* [App Health](https://github.com/sass-maker/app-health) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Privacy-first endpoint health for Node, Go, and OpenTelemetry services; projects only method, normalized route, status, duration, timestamp, and optional release into aggregate views.
+* [App Health](https://github.com/sass-maker/app-health) ⭐ 0 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Privacy-first endpoint health for Node, Go, and OpenTelemetry services; projects only method, normalized route, status, duration, timestamp, and optional release into aggregate views.
 * [Sematext Cloud](https://sematext.com/) - Infrastructure, log, and digital experience monitoring with service and log auto-discovery. Basic plan is free.
 * [TraceKit](https://tracekit.dev) - Lightweight APM combining distributed tracing, live breakpoints, and session replay. Built on OpenTelemetry with SDKs for 13+ languages (frontend to backend).
 * [Apitally](https://apitally.io) - API monitoring, analytics, and request logging for REST APIs, with lightweight open-source SDKs for Python, Node.js, Go, .NET, and Java.
@@ -711,12 +711,12 @@ As GPU workloads become central to AI/ML production systems, observability at th
 
 ## 15. Examples and Sandboxes
 
-* [Spring PetClinic Sample Application](https://github.com/spring-petclinic/spring-petclinic-microservices) ⭐ 2,248 | 🐛 12 | 🌐 Java | 📅 2026-12-01 - Distributed version of the Spring PetClinic Sample Application built with Spring Cloud.
+* [Spring PetClinic Sample Application](https://github.com/spring-petclinic/spring-petclinic-microservices) ⭐ 2,249 | 🐛 10 | 🌐 Java | 📅 2026-12-02 - Distributed version of the Spring PetClinic Sample Application built with Spring Cloud.
 * [FastAPI with Observability](https://github.com/Blueswen/fastapi-observability) ⭐ 1,123 | 🐛 6 | 🌐 Python | 📅 2026-04-12 - Docker ready. Telemetry FastAPI application with three pillars of observability: Traces (Tempo), Metrics (Prometheus), Logs (Loki) on Grafana through OpenTelemetry and OpenMetrics. Using examplar for cross querying between traces, metrics and logs.
-* [Prod Forge Backend](https://github.com/prod-forge/backend) ⭐ 485 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-27 - NestJS reference API with a local Prometheus, Loki, Tempo and Grafana stack on Docker Compose, structured logs with trace IDs and a script that verifies the pipeline end to end.
+* [Prod Forge Backend](https://github.com/prod-forge/backend) ⭐ 484 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-27 - NestJS reference API with a local Prometheus, Loki, Tempo and Grafana stack on Docker Compose, structured logs with trace IDs and a script that verifies the pipeline end to end.
 * [Grafana tns](https://github.com/grafana/tns) ⭐ 241 | 🐛 28 | 🌐 Jsonnet | 📅 2026-11-30 - Observability Demo App.
-* [Forge](https://github.com/reliant-labs/forge) ⭐ 12 | 🐛 53 | 🌐 Go | 📅 2026-12-01 - Open-source Go + React framework and CLI with OpenTelemetry built in. `forge env up dev` starts a local OTel Collector, ClickHouse and HyperDX already receiving traces, metrics and logs, and `forge obs check` judges each deploy against its own telemetry.
-* [OpenChainBench](https://github.com/ChainBench/OpenChainBench) ⭐ 11 | 🐛 5 | 🌐 Go | 📅 2026-12-01 - Open benchmark stack for Blockchain RPC providers. Multi-region harnesses scrape live tx-landing, latency and finality metrics; Next.js front-end exposes the dashboards and the raw Prometheus data ([website](https://openchainbench.com)).
+* [Forge](https://github.com/reliant-labs/forge) ⭐ 13 | 🐛 51 | 🌐 Go | 📅 2026-12-02 - Open-source Go + React framework and CLI with OpenTelemetry built in. `forge env up dev` starts a local OTel Collector, ClickHouse and HyperDX already receiving traces, metrics and logs, and `forge obs check` judges each deploy against its own telemetry.
+* [OpenChainBench](https://github.com/ChainBench/OpenChainBench) ⭐ 11 | 🐛 0 | 🌐 Go | 📅 2026-12-02 - Open benchmark stack for Blockchain RPC providers. Multi-region harnesses scrape live tx-landing, latency and finality metrics; Next.js front-end exposes the dashboards and the raw Prometheus data ([website](https://openchainbench.com)).
 * [My Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) ⭐ 9 | 🐛 0 | 🌐 Shell | 📅 2023-04-03 - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
 * [Node.js boilerplate app (JavaScript)](https://github.com/Olivr/app-node-js) ⭐ 4 | 🐛 22 | 🌐 JavaScript | 📅 2026-04-15 - Docker and Kubernetes ready. Observability (logs, metrics, traces) included.
 * [My Spring PetClinic Sample Application](https://github.com/adriannovegil/spring-petclinic-microservices-sre) ⭐ 2 | 🐛 0 | 🌐 Java | 📅 2022-07-07 - My fork of the official repository.
@@ -724,7 +724,7 @@ As GPU workloads become central to AI/ML production systems, observability at th
 ## 16. References
 
 * <https://github.com/crazy-canux/awesome-monitoring> ⭐ 758 | 🐛 28 | 🌐 Go | 📅 2025-02-25
-* <https://github.com/Enapiuz/awesome-monitoring> ⭐ 440 | 🐛 16 | 📅 2026-12-01
+* <https://github.com/Enapiuz/awesome-monitoring> ⭐ 440 | 🐛 17 | 📅 2026-12-01
 * [My Awesome Chaos Engineering Repo ;-)](https://github.com/adriannovegil/awesome-chaos-engineering) ⭐ 48 | 🐛 1 | 🌐 Makefile | 📅 2026-10-17
 * [My Awesome SRE Repo ;-)](https://github.com/adriannovegil/awesome-sre) ⭐ 15 | 🐛 3 | 📅 2026-11-06
 * [My Awesome Profiling Repo ;-)](https://github.com/adriannovegil/awesome-profiling) ⭐ 13 | 🐛 0 | 📅 2026-09-28
@@ -744,4 +744,4 @@ Thank you!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
